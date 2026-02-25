@@ -1,0 +1,439 @@
+{
+  "modules": [
+    {
+      "id": "mod-001",
+      "title": "Yapay Zeka Temelleri",
+      "category": "Yapay Zeka",
+      "level": "Başlangıç",
+      "duration": "4 saat",
+      "description": "Makine öğrenmesi, derin öğrenme ve yapay zeka kavramlarına giriş. Bu modülde yapay zekanın tarihsel gelişimi, temel algoritmaları ve uygulama alanları ele alınmaktadır.",
+      "instructor": "Dr. Ayşe Kaya",
+      "thumbnail": null,
+      "materials": [
+        { "id": "mat-001-1", "title": "YZ'ye Giriş - Ders Notları", "type": "pdf", "size": "2.4 MB" },
+        { "id": "mat-001-2", "title": "Makine Öğrenmesi Temelleri", "type": "pdf", "size": "3.1 MB" },
+        { "id": "mat-001-3", "title": "Örnek Uygulama Kodları", "type": "zip", "size": "1.2 MB" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Yapay Zeka terimi ilk olarak hangi yılda ortaya çıkmıştır?",
+          "options": ["1943", "1956", "1969", "1982"],
+          "correct": 1,
+          "explanation": "Yapay Zeka terimi 1956 yılında Dartmouth Konferansı'nda John McCarthy tarafından kullanılmıştır."
+        },
+        {
+          "id": "q2",
+          "text": "Makine öğrenmesinde aşırı öğrenme (overfitting) ne anlama gelir?",
+          "options": [
+            "Modelin eğitim verisine çok iyi uyum sağlaması ancak test verisinde başarısız olması",
+            "Modelin hiç öğrenememesi",
+            "Eğitim süresinin çok uzun olması",
+            "Veri setinin çok büyük olması"
+          ],
+          "correct": 0,
+          "explanation": "Overfitting, modelin eğitim verilerini ezberlemesi fakat yeni verilerde genelleme yapamaması durumudur."
+        },
+        {
+          "id": "q3",
+          "text": "Hangisi denetimli öğrenme (supervised learning) algoritmasıdır?",
+          "options": ["K-Means Kümeleme", "Doğrusal Regresyon", "Temel Bileşen Analizi", "DBSCAN"],
+          "correct": 1,
+          "explanation": "Doğrusal Regresyon, etiketli veri kullanarak tahmin yapan denetimli öğrenme algoritmasıdır."
+        },
+        {
+          "id": "q4",
+          "text": "Derin öğrenmede 'aktivasyon fonksiyonu' ne işe yarar?",
+          "options": [
+            "Veri normalizasyonu sağlar",
+            "Nörona doğrusal olmayan özellik kazandırır",
+            "Öğrenme hızını belirler",
+            "Veri kümesini böler"
+          ],
+          "correct": 1,
+          "explanation": "Aktivasyon fonksiyonları, sinir ağlarına doğrusal olmayan dönüşümler ekleyerek karmaşık örüntüleri öğrenmelerini sağlar."
+        },
+        {
+          "id": "q5",
+          "text": "Aşağıdakilerden hangisi bir yapay sinir ağı türü değildir?",
+          "options": ["CNN", "RNN", "SVM", "GAN"],
+          "correct": 2,
+          "explanation": "SVM (Destek Vektör Makinesi) bir yapay sinir ağı değil, istatistiksel bir sınıflandırma algoritmasıdır."
+        }
+      ]
+    },
+    {
+      "id": "mod-002",
+      "title": "Siber Güvenlik Esasları",
+      "category": "Güvenlik",
+      "level": "Orta",
+      "duration": "6 saat",
+      "description": "Ağ güvenliği, kriptografi, saldırı türleri ve savunma mekanizmaları. Kurumsal ortamlarda güvenlik politikalarının oluşturulması ve uygulanması.",
+      "instructor": "Msc. Emre Demir",
+      "thumbnail": null,
+      "materials": [
+        { "id": "mat-002-1", "title": "Ağ Güvenliği Temelleri", "type": "pdf", "size": "4.7 MB" },
+        { "id": "mat-002-2", "title": "Kriptografi El Kitabı", "type": "pdf", "size": "2.9 MB" },
+        { "id": "mat-002-3", "title": "Güvenlik Araçları Rehberi", "type": "pdf", "size": "1.8 MB" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "text": "SSL/TLS protokolünün temel amacı nedir?",
+          "options": [
+            "Veri sıkıştırma",
+            "Şifreli iletişim sağlama",
+            "Bant genişliği artırma",
+            "IP adresi gizleme"
+          ],
+          "correct": 1,
+          "explanation": "SSL/TLS, istemci ve sunucu arasındaki iletişimi şifreleyerek güvenli veri transferi sağlar."
+        },
+        {
+          "id": "q2",
+          "text": "SQL Injection saldırısı hangi güvenlik açığından yararlanır?",
+          "options": [
+            "Zayıf şifre politikası",
+            "Kullanıcı girişlerinin doğrulanmaması",
+            "Eski yazılım sürümleri",
+            "Açık portlar"
+          ],
+          "correct": 1,
+          "explanation": "SQL Injection, uygulamanın kullanıcı girdilerini yeterince doğrulamaması sonucu veritabanına zararlı SQL komutları enjekte edilmesidir."
+        },
+        {
+          "id": "q3",
+          "text": "Zero-Day açığı nedir?",
+          "options": [
+            "Sıfır gün içinde kapatılan açık",
+            "Üretici tarafından bilinmeyen, henüz yamalanmamış açık",
+            "Yeni keşfedilen yazılım",
+            "Test ortamındaki açık"
+          ],
+          "correct": 1,
+          "explanation": "Zero-Day açığı, yazılım üreticisinin henüz haberdar olmadığı ve yamasının bulunmadığı güvenlik açıklarıdır."
+        },
+        {
+          "id": "q4",
+          "text": "Phishing saldırısında temel yöntem hangisidir?",
+          "options": [
+            "Ağ trafiğini izleme",
+            "Sosyal mühendislik ile kimlik bilgisi çalma",
+            "Şifre kırma araçları kullanma",
+            "Fiziksel erişim sağlama"
+          ],
+          "correct": 1,
+          "explanation": "Phishing, kullanıcıları güvenilir görünen sahte iletişimlerle kandırarak kimlik bilgilerini ele geçirme saldırısıdır."
+        },
+        {
+          "id": "q5",
+          "text": "DDoS saldırısının amacı nedir?",
+          "options": [
+            "Veri çalmak",
+            "Sistemi aşırı yükleyerek erişilemez hale getirmek",
+            "Sisteme sızmak",
+            "Veri şifrelemek"
+          ],
+          "correct": 1,
+          "explanation": "DDoS (Dağıtık Hizmet Reddi) saldırıları, hedef sistemi yoğun trafik ile bunaltarak meşru kullanıcıların erişimini engeller."
+        }
+      ]
+    },
+    {
+      "id": "mod-003",
+      "title": "Veri Bilimi ve Analitik",
+      "category": "Veri Bilimi",
+      "level": "Orta",
+      "duration": "5 saat",
+      "description": "Veri toplama, temizleme, analiz ve görselleştirme teknikleri. Python ile veri analizi, istatistiksel yöntemler ve iş zekası uygulamaları.",
+      "instructor": "Dr. Zeynep Arslan",
+      "thumbnail": null,
+      "materials": [
+        { "id": "mat-003-1", "title": "Python ile Veri Analizi", "type": "pdf", "size": "5.2 MB" },
+        { "id": "mat-003-2", "title": "İstatistik Temelleri", "type": "pdf", "size": "3.4 MB" },
+        { "id": "mat-003-3", "title": "Veri Görselleştirme Örnekleri", "type": "zip", "size": "2.1 MB" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Pandas kütüphanesinde eksik veri (NaN) nasıl doldurulur?",
+          "options": ["df.remove()", "df.fillna()", "df.clean()", "df.fix()"],
+          "correct": 1,
+          "explanation": "Pandas'ta fillna() metodu ile eksik değerler belirli bir değer veya yöntemle doldurulabilir."
+        },
+        {
+          "id": "q2",
+          "text": "Korelasyon katsayısı -1'e yaklaştığında ne ifade eder?",
+          "options": [
+            "İki değişken arasında ilişki yoktur",
+            "Güçlü pozitif ilişki vardır",
+            "Güçlü negatif ilişki vardır",
+            "Veri hatalıdır"
+          ],
+          "correct": 2,
+          "explanation": "Korelasyon katsayısı -1'e yaklaştıkça iki değişken arasındaki ters yönlü doğrusal ilişki güçlenir."
+        },
+        {
+          "id": "q3",
+          "text": "Aşağıdakilerden hangisi bir veri görselleştirme kütüphanesidir?",
+          "options": ["NumPy", "Matplotlib", "Scikit-learn", "TensorFlow"],
+          "correct": 1,
+          "explanation": "Matplotlib, Python'da grafik ve veri görselleştirme için kullanılan temel kütüphanedir."
+        },
+        {
+          "id": "q4",
+          "text": "ETL sürecinin açılımı nedir?",
+          "options": [
+            "Extract, Transform, Load",
+            "Evaluate, Test, Learn",
+            "Explore, Train, Launch",
+            "Export, Transfer, Link"
+          ],
+          "correct": 0,
+          "explanation": "ETL; Extract (çıkar), Transform (dönüştür), Load (yükle) adımlarından oluşan veri entegrasyon sürecidir."
+        },
+        {
+          "id": "q5",
+          "text": "Büyük veri bağlamında 'velocity' kavramı ne anlama gelir?",
+          "options": [
+            "Verinin büyüklüğü",
+            "Verinin çeşitliliği",
+            "Verinin oluşma ve işlenme hızı",
+            "Verinin doğruluğu"
+          ],
+          "correct": 2,
+          "explanation": "Büyük verinin 3V özelliğinden biri olan Velocity, verinin ne kadar hızlı üretildiğini ve işlenmesi gerektiğini ifade eder."
+        }
+      ]
+    },
+    {
+      "id": "mod-004",
+      "title": "Bulut Bilişim Mimarisi",
+      "category": "Bulut",
+      "level": "İleri",
+      "duration": "8 saat",
+      "description": "AWS, Azure ve GCP platformlarında mimari tasarım desenleri. Mikroservis, konteynerizasyon ve DevOps pratikleri ile modern bulut altyapısı kurulumu.",
+      "instructor": "Msc. Bora Yıldız",
+      "thumbnail": null,
+      "materials": [
+        { "id": "mat-004-1", "title": "Bulut Mimarisi Temelleri", "type": "pdf", "size": "6.8 MB" },
+        { "id": "mat-004-2", "title": "Docker ve Kubernetes", "type": "pdf", "size": "4.2 MB" },
+        { "id": "mat-004-3", "title": "DevOps Araçları Rehberi", "type": "pdf", "size": "3.5 MB" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "text": "IaaS, PaaS ve SaaS arasındaki temel fark nedir?",
+          "options": [
+            "Hız farkı",
+            "Yönetim sorumluluğunun paylaşım düzeyi",
+            "Güvenlik seviyesi",
+            "Maliyet farkı"
+          ],
+          "correct": 1,
+          "explanation": "IaaS altyapıyı, PaaS platformu, SaaS ise uygulamayı hizmet olarak sunar; her birinde müşteri ve sağlayıcı farklı sorumluluk alır."
+        },
+        {
+          "id": "q2",
+          "text": "Kubernetes'te 'Pod' nedir?",
+          "options": [
+            "Bir sunucu tipi",
+            "Bir veya daha fazla konteyneri barındıran en küçük dağıtım birimi",
+            "Bir ağ protokolü",
+            "Bir depolama türü"
+          ],
+          "correct": 1,
+          "explanation": "Pod, Kubernetes'te bir veya birden fazla konteyneri aynı ağ ve depolama kaynaklarını paylaşarak çalıştıran temel birimdir."
+        },
+        {
+          "id": "q3",
+          "text": "Auto-scaling ne sağlar?",
+          "options": [
+            "Sabit kaynak kullanımı",
+            "Yük durumuna göre otomatik kaynak artırma/azaltma",
+            "Otomatik yedekleme",
+            "Güvenlik tarama"
+          ],
+          "correct": 1,
+          "explanation": "Auto-scaling, trafik ve iş yüküne göre sistem kaynaklarını otomatik olarak ölçeklendirerek hem performansı hem de maliyeti optimize eder."
+        },
+        {
+          "id": "q4",
+          "text": "CDN'nin (Content Delivery Network) temel faydası nedir?",
+          "options": [
+            "Veri şifreleme",
+            "İçeriği coğrafi olarak dağıtarak gecikmeyi azaltma",
+            "Veritabanı yönetimi",
+            "Kod derleme"
+          ],
+          "correct": 1,
+          "explanation": "CDN, içeriği kullanıcıya coğrafi olarak yakın sunuculardan servis ederek yükleme sürelerini önemli ölçüde azaltır."
+        },
+        {
+          "id": "q5",
+          "text": "Mikroservis mimarisinin monolitik mimariye göre avantajı nedir?",
+          "options": [
+            "Her zaman daha hızlıdır",
+            "Servislerin bağımsız geliştirme, dağıtım ve ölçeklendirilmesi",
+            "Daha az kod yazılır",
+            "Güvenlik açıkları azalır"
+          ],
+          "correct": 1,
+          "explanation": "Mikroservisler, her bileşenin bağımsız geliştirilmesi, test edilmesi ve ölçeklendirilmesine olanak tanıyarak esneklik ve çeviklik sağlar."
+        }
+      ]
+    },
+    {
+      "id": "mod-005",
+      "title": "Nesnelerin İnterneti (IoT)",
+      "category": "IoT",
+      "level": "Başlangıç",
+      "duration": "3 saat",
+      "description": "Gömülü sistemler, sensörler, kablosuz iletişim protokolleri ve IoT ekosistemi. Akıllı şehir ve endüstri 4.0 uygulamalarına giriş.",
+      "instructor": "Dr. Mert Çelik",
+      "thumbnail": null,
+      "materials": [
+        { "id": "mat-005-1", "title": "IoT Ekosistemi Rehberi", "type": "pdf", "size": "2.8 MB" },
+        { "id": "mat-005-2", "title": "Arduino ile IoT Projeleri", "type": "pdf", "size": "3.7 MB" },
+        { "id": "mat-005-3", "title": "MQTT Protokol Dökümantasyonu", "type": "pdf", "size": "1.4 MB" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "text": "MQTT protokolü IoT'de neden tercih edilir?",
+          "options": [
+            "Yüksek bant genişliği kullanımı",
+            "Düşük bant genişliği ve hafif yapısı",
+            "Güvenlik özellikleri",
+            "Hız avantajı"
+          ],
+          "correct": 1,
+          "explanation": "MQTT, düşük bant genişliği ve enerji tüketen IoT cihazları için optimize edilmiş, hafif bir mesajlaşma protokolüdür."
+        },
+        {
+          "id": "q2",
+          "text": "Edge computing IoT sistemlerine ne sağlar?",
+          "options": [
+            "Merkezi veri işleme",
+            "Veriyi kaynağa yakın işleyerek gecikmeyi azaltma",
+            "Daha fazla depolama alanı",
+            "Yüksek güvenlik"
+          ],
+          "correct": 1,
+          "explanation": "Edge computing, veriyi bulut yerine cihaza yakın işleyerek gecikmeyi azaltır ve bant genişliği kullanımını düşürür."
+        },
+        {
+          "id": "q3",
+          "text": "Aşağıdakilerden hangisi kısa menzilli IoT iletişim protokolüdür?",
+          "options": ["LoRaWAN", "Zigbee", "NB-IoT", "Sigfox"],
+          "correct": 1,
+          "explanation": "Zigbee, kısa menzilli (10-100m), düşük güç tüketimli bir IoT iletişim protokolüdür."
+        },
+        {
+          "id": "q4",
+          "text": "Endüstri 4.0'ın temel bileşenlerinden biri hangisidir?",
+          "options": ["Kağıt tabanlı süreçler", "Siber-fiziksel sistemler", "Manuel üretim", "İzole makineler"],
+          "correct": 1,
+          "explanation": "Siber-fiziksel sistemler, fiziksel makineleri dijital sistemlerle entegre ederek akıllı üretimi mümkün kılar."
+        },
+        {
+          "id": "q5",
+          "text": "IoT güvenliğinde en kritik sorun nedir?",
+          "options": [
+            "Yüksek enerji tüketimi",
+            "Kısıtlı kaynaklara sahip cihazlarda güvenlik uygulaması",
+            "Veri depolama maliyeti",
+            "İnternet bağlantısı gerektirmesi"
+          ],
+          "correct": 1,
+          "explanation": "IoT cihazlarının sınırlı işlem gücü ve belleği, güçlü kriptografi ve güvenlik protokollerinin uygulanmasını zorlaştırır."
+        }
+      ]
+    },
+    {
+      "id": "mod-006",
+      "title": "Blockchain ve Dağıtık Sistemler",
+      "category": "Blockchain",
+      "level": "İleri",
+      "duration": "7 saat",
+      "description": "Dağıtık defter teknolojisi, konsensüs mekanizmaları, akıllı sözleşmeler ve merkeziyetsiz uygulamalar. Ethereum ekosistemi ve Solidity programlama.",
+      "instructor": "Msc. Selin Öztürk",
+      "thumbnail": null,
+      "materials": [
+        { "id": "mat-006-1", "title": "Blockchain Temelleri", "type": "pdf", "size": "4.1 MB" },
+        { "id": "mat-006-2", "title": "Solidity Programlama Rehberi", "type": "pdf", "size": "5.6 MB" },
+        { "id": "mat-006-3", "title": "DeFi Ekosistemi Analizi", "type": "pdf", "size": "2.3 MB" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Blockchain'de 'immutability' ne anlama gelir?",
+          "options": [
+            "Verilerin hızlı güncellenmesi",
+            "Bir kez yazılan verinin değiştirilememesi",
+            "Verilerin şifrelenmesi",
+            "Ağa katılım kuralları"
+          ],
+          "correct": 1,
+          "explanation": "Blockchain'de immutability, zincire eklenen verilerin kriptografik bağlantıları nedeniyle değiştirilememesi özelliğidir."
+        },
+        {
+          "id": "q2",
+          "text": "Proof of Work konsensüs mekanizması ne gerektirir?",
+          "options": [
+            "Büyük miktarda kripto para stake",
+            "Hesaplama gücü ile matematiksel bulmaca çözme",
+            "Sosyal güven skoru",
+            "Coğrafi dağılım"
+          ],
+          "correct": 1,
+          "explanation": "PoW'da madenciler, yeni blok eklemek için yoğun hesaplama gerektiren kriptografik bulmacaları çözmek zorundadır."
+        },
+        {
+          "id": "q3",
+          "text": "Akıllı sözleşme (smart contract) nedir?",
+          "options": [
+            "Dijital imzalı belge",
+            "Blockchain üzerinde otomatik çalışan, önceden yazılmış kod",
+            "Şifreli mesaj",
+            "Merkezi veritabanı kaydı"
+          ],
+          "correct": 1,
+          "explanation": "Akıllı sözleşmeler, koşullar sağlandığında otomatik olarak çalışan, blockchain üzerinde depolanan ve değiştirilemeyen kod bloklarıdır."
+        },
+        {
+          "id": "q4",
+          "text": "51% saldırısı nedir?",
+          "options": [
+            "Ağın %51'ine erişim sağlama",
+            "Ağ hash gücünün yarısından fazlasını ele geçirerek blok zincirini manipüle etme",
+            "51 düğümden oluşan ağ",
+            "Akıllı sözleşme açığı"
+          ],
+          "correct": 1,
+          "explanation": "51% saldırısında saldırgan, ağın hesaplama gücünün çoğunluğunu ele geçirerek işlemleri tersine çevirebilir."
+        },
+        {
+          "id": "q5",
+          "text": "NFT'nin açılımı nedir?",
+          "options": [
+            "New Financial Technology",
+            "Non-Fungible Token",
+            "Network File Transfer",
+            "Next Function Type"
+          ],
+          "correct": 1,
+          "explanation": "NFT (Non-Fungible Token), blockchain üzerinde benzersiz ve değiştirilemez dijital varlıkları temsil eden token türüdür."
+        }
+      ]
+    }
+  ],
+  "badges": [
+    { "id": "badge-ai", "moduleId": "mod-001", "title": "YZ Uzmanı", "description": "Yapay Zeka Temelleri sınavını %100 başarıyla tamamladı", "icon": "AI" },
+    { "id": "badge-sec", "moduleId": "mod-002", "title": "Güvenlik Analisti", "description": "Siber Güvenlik Esasları sınavını %100 başarıyla tamamladı", "icon": "SEC" },
+    { "id": "badge-ds", "moduleId": "mod-003", "title": "Veri Bilimcisi", "description": "Veri Bilimi ve Analitik sınavını %100 başarıyla tamamladı", "icon": "DS" },
+    { "id": "badge-cloud", "moduleId": "mod-004", "title": "Bulut Mimarı", "description": "Bulut Bilişim Mimarisi sınavını %100 başarıyla tamamladı", "icon": "CLD" },
+    { "id": "badge-iot", "moduleId": "mod-005", "title": "IoT Mühendisi", "description": "Nesnelerin İnterneti sınavını %100 başarıyla tamamladı", "icon": "IOT" },
+    { "id": "badge-bc", "moduleId": "mod-006", "title": "Blockchain Geliştiricisi", "description": "Blockchain ve Dağıtık Sistemler sınavını %100 başarıyla tamamladı", "icon": "BC" }
+  ]
+}
